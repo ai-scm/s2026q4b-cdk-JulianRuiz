@@ -34,8 +34,6 @@ cdk bootstrap
 
 Crea en la cuenta el stack `CDKToolkit`, con un bucket S3 y roles IAM que CDK usa para desplegar. Se hace una sola vez por cuenta y región.
 
-![cdk bootstrap](../img/02-cdk-bootstrap.png)
-
 ## Pasos 4 y 5: compilar y listar stacks
 
 ```bash
@@ -84,8 +82,6 @@ new cdk.CfnOutput(this, "myFunctionUrlOutput", {
 
 - `addFunctionUrl` crea un endpoint HTTPS para la Lambda. Con `NONE` queda pública, por eso al final se destruye todo.
 - `CfnOutput` imprime la URL al terminar el deploy.
-
-![Código de la parte 1](../img/01-parte1-codigo-lambda.png)
 
 ## Paso 8: sintetizar
 
