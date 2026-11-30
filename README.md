@@ -15,7 +15,6 @@ Ejercicio práctico de **AWS CDK v2 con TypeScript**:
 | [`codigo/parte1-lambda/lib/hello-cdk-stack.ts`](codigo/parte1-lambda/lib/hello-cdk-stack.ts) | Código del stack al terminar la parte 1 |
 | [`codigo/parte2-s3/lib/hello-cdk-stack.ts`](codigo/parte2-s3/lib/hello-cdk-stack.ts) | Código del stack al terminar la parte 2 (versión final) |
 | [`codigo/bin/hello-cdk.ts`](codigo/bin/hello-cdk.ts) | Punto de entrada de la app CDK, sin datos de la cuenta |
-| [`img/`](img/) | Pantallazos del proceso (con datos sensibles ocultos) |
 
 ## Arquitectura final
 
