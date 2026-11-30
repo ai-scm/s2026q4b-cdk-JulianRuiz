@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Salida de cdk synth / deploy
+cdk.out/
+.cdk.staging/
+
+# Archivos compilados de TypeScript
+*.js
+!jest.config.js
+*.d.ts
+
+# Credenciales y variables locales (nunca subir)
+.env
+*.pem
+.aws/
